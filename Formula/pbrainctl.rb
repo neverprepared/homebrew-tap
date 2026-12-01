@@ -67,7 +67,7 @@ end
 class Pbrainctl < Formula
   desc "MCP server + daemon for durable, validated long-term memory (phantom-brain)"
   homepage "https://github.com/neverprepared/phantom-brain"
-  version "3.39.0"
+  version "3.39.1"
   license "MIT"
 
   # Use `if Hardware::CPU.arm?` (not `on_arm`/`on_intel`): nested
@@ -76,19 +76,19 @@ class Pbrainctl < Formula
   # GoReleaser-proven pattern (see mcp-slack.rb in the tap).
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v3.39.0/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "d7b7385679957ccc1d58cdad0418d2e97ccdd1ecf597bd48608847195d285d59"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v3.39.1/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "17cdde366fc658aea0983c32e5f9e23a96471e37fe8364c827a11e5907157066"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v3.39.0/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "0a54468a5bb31cd31085f6a342e2872aa4ecd61259cd5e65da8a93835630c234"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v3.39.1/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "4c3f6592d12a32d38811da7a126a697ff46b9d71d126f33d002a8d9ed13b3e34"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v3.39.0/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "37bcef5604f56823ed3a2c218606e621b7d1008e6e191a70b5dafbc0bdd9e8bc"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v3.39.1/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "3470ccd40cafd38aa581c57739ddc5b7a2c2ea2d32237a66f059446952ee6267"
     end
   end
 
