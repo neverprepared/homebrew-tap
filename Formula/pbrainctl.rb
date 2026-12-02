@@ -67,7 +67,7 @@ end
 class Pbrainctl < Formula
   desc "MCP server + daemon for durable, validated long-term memory (phantom-brain)"
   homepage "https://github.com/neverprepared/phantom-brain"
-  version "4.2.0"
+  version "4.3.0"
   license "MIT"
 
   # Use `if Hardware::CPU.arm?` (not `on_arm`/`on_intel`): nested
@@ -76,19 +76,19 @@ class Pbrainctl < Formula
   # GoReleaser-proven pattern (see mcp-slack.rb in the tap).
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.2.0/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "08c62049287c3df19b0e23e532cfc596a48b173d6a3077db8bb48b31cda13729"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.3.0/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "c7cb2afda2e771cd97a50dc3f49ce2dc5cce9605668806f48818df0e16727e79"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.2.0/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "609292168cdbeda5b7cc288d7d46e2a3e53a65ec885963f0ecb43613e54fbbb9"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.3.0/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "70e4b0f4542bda924c5ee432c314e26cdffca488fc9f22c7d7f83796b2370670"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.2.0/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "189b87719b25b3676837b7f6418e68282e5a4e6381e77f6685c3f1671d1dddee"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.3.0/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "10d60c2691a32d2ed58d9912dae5e302f2b1e22cc8ddc1929c7ea5a583ee09e6"
     end
   end
 
