@@ -67,7 +67,7 @@ end
 class Pbrainctl < Formula
   desc "MCP server + daemon for durable, validated long-term memory (phantom-brain)"
   homepage "https://github.com/neverprepared/phantom-brain"
-  version "4.4.0"
+  version "4.4.1"
   license "MIT"
 
   # Use `if Hardware::CPU.arm?` (not `on_arm`/`on_intel`): nested
@@ -76,19 +76,19 @@ class Pbrainctl < Formula
   # GoReleaser-proven pattern (see mcp-slack.rb in the tap).
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.0/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "6a490f6b237aa4e48bf85ac9161519854f3276aa319354a33e955a7d4755e852"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.1/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "d8a93f2b7547d6c57e6920014fbb3fd257beb0e66cca33d0a9fb280d518fc555"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.0/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "3860321473de082915315600263d7beef026768ee9d1eb5c22f6b057c9aab706"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.1/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "b40436a9513bd58db40268f54d78b89ed6e88d815ec06dcf0c52a1d82a36df19"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.0/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "c77f4e3d5ba33f993853461f86f4a80d4bbc77fe745f73d4d0f2d0c7f5bc3a03"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.1/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "844a6bec2741a88c9087aff4b52110efeaf8332a1709f1f5145c0853b42adac6"
     end
   end
 
