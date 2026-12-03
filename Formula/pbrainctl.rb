@@ -67,7 +67,7 @@ end
 class Pbrainctl < Formula
   desc "MCP server + daemon for durable, validated long-term memory (phantom-brain)"
   homepage "https://github.com/neverprepared/phantom-brain"
-  version "4.4.3"
+  version "4.5.0"
   license "MIT"
 
   # Use `if Hardware::CPU.arm?` (not `on_arm`/`on_intel`): nested
@@ -76,19 +76,19 @@ class Pbrainctl < Formula
   # GoReleaser-proven pattern (see mcp-slack.rb in the tap).
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.3/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "c367f18152bd7d62e8a50cdf8379b3fee1e843880af22ab1c2e6277ed150bf0a"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.5.0/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "ba1f8172c03c074090f0c669d8441504a731959cad55df7ff121947dc4145c22"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.3/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "0e99d3d5f037c6411a780407323844d16c712f96a747136e4bd0793d4d445292"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.5.0/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "11b3a584f16dbd82fc11d281b03246c7108a33dedfa7bd25ccda0531c62dd73c"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.4.3/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "0fe90cec5900ef99fb0d5fe20dd5a7ae8577d74df07813a99c814aca7190a41d"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.5.0/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "3aa4c73ff0569f0ef4fd604fd383c8b19e31b8ebc5b2504100ca77d424fb3cd3"
     end
   end
 
