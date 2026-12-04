@@ -67,7 +67,7 @@ end
 class Pbrainctl < Formula
   desc "MCP server + daemon for durable, validated long-term memory (phantom-brain)"
   homepage "https://github.com/neverprepared/phantom-brain"
-  version "4.6.0"
+  version "4.6.1"
   license "MIT"
 
   # Use `if Hardware::CPU.arm?` (not `on_arm`/`on_intel`): nested
@@ -76,19 +76,19 @@ class Pbrainctl < Formula
   # GoReleaser-proven pattern (see mcp-slack.rb in the tap).
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.6.0/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "6f0df858c10fb25d95d7d9b342e431db61cc1f473311d16abc4042797360e87b"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.6.1/pbrainctl_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "215b63c213dc7da437662c7f301fc26800c21426030b79360b009e0c997efc50"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.6.0/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "53ad21059f74a3e3d2cefdbfe1ec2d9e99fc6ef77f00ddec2a3bf539031127d5"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.6.1/pbrainctl_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "20b03a6d22861e47cfe7982c7a8c2b4b3a4f42dbfc50939d642096891f9d98ff"
     end
     if Hardware::CPU.arm?
-      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.6.0/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "cb0050cd7d42e1de8c1c68c634c138cc347ba543b60ead4f2ab38a07daae48ec"
+      url "https://github.com/neverprepared/phantom-brain/releases/download/v4.6.1/pbrainctl_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "5bfe5d1de196321cebeb2b6a96e3100570958b3d3c9ee668c01c8730eef0da3b"
     end
   end
 
